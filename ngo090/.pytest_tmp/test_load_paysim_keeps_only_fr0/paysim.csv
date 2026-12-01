@@ -1,5 +1,0 @@
-step,type,amount,nameOrig,oldbalanceOrg,newbalanceOrig,nameDest,oldbalanceDest,newbalanceDest,isFraud,isFlaggedFraud
-1,PAYMENT,5.0,a,1.0,0.0,b,1.0,2.0,0,0
-1,TRANSFER,6.0,a,1.0,0.0,b,1.0,2.0,1,0
-2,CASH_IN,7.0,a,1.0,0.0,b,1.0,2.0,0,0
-2,CASH_OUT,8.0,a,1.0,0.0,b,1.0,2.0,0,0
