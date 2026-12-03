@@ -1,10 +1,10 @@
-# David Kiese CV
+# H&eacute;l&egrave;ne Alvarez CV
 
 This folder contains a fictional CV webpage created for Homework 3.
 
 ## Identity
 
-David Kiese is a **Signal Archivist**. He collects overlooked traces of everyday life, including transit maps, public announcements, neighborhood recordings, and changing city patterns, and turns them into accessible digital archives.
+H&eacute;l&egrave;ne Alvarez is a **French-Spanish Signal Archivist**. She collects overlooked traces of everyday life, including transit maps, public announcements, neighborhood recordings, and changing city patterns, and turns them into accessible digital archives.
 
 ## Files
 
@@ -23,5 +23,3 @@ Bootstrap and Bootstrap Icons are loaded through jsDelivr CDN links in `index.ht
 ## Viewing the CV
 
 Open `index.html` in a web browser. The page includes **Download as PDF** buttons at the top and bottom. Select **Save as PDF** in the browser print dialog and enable background graphics to preserve the colors.
-
-All personal details, universities, organizations, and projects shown on the page are fictional.
