@@ -17,3 +17,6 @@ venv/
 htmlcov/
 .DS_Store
 Thumbs.db
+
+# Other folder and files
+homework-2/
